@@ -4,12 +4,14 @@
 
 - An integer value can be defined as one or more consecutive digits.
 - All four methods are defined inside the `Lasagna` object, indented below it.
+- The tests call all four methods, so they compile only when all four are defined.
+  To run the tests before you have finished, give the remaining methods `???` as their body: it compiles, and fails only when the method is called.
 
 ## 1. Define the expected oven time in minutes
 
-- You need to define a [method][methods] without any parameters.
+- This is a [method][methods] without any parameters.
 - The method returns an [integer][built-in-types].
-- The stub already contains this method: replace `???` with its body.
+- The stub already contains this method: replace the placeholder `???` with its body.
 
 ## 2. Calculate the remaining oven time in minutes
 

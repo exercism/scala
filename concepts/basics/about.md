@@ -35,7 +35,7 @@ The return type of a method can be inferred, but it is good practice to write it
 
 ## Integers
 
-Whole numbers have the type `Int`.
+Whole numbers such as `42` have the type `Int`.
 They support the usual arithmetic operators, such as `+`, `-`, `*`, `/` and `%`.
 Dividing two integers gives an integer:
 

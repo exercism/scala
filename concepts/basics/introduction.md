@@ -32,7 +32,7 @@ val inferred = 10      // the type is inferred to be Int
 
 ## Integers
 
-Whole numbers have the type `Int`.
+Whole numbers such as `42` have the type `Int`.
 They support the usual arithmetic operators, such as `+`, `-` and `*`.
 
 ```scala
