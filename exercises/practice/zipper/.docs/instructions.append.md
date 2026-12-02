@@ -8,7 +8,7 @@ The operations are the ones in the stub (`fromTree`, `toTree`, `value`, `left`, 
 
 The stub does not compile as it is, because the type `Zipper[A]` is missing.
 Designing that type is the heart of the exercise.
-You can define it as a type alias inside `object Zipper`, where the comment `??? Zipper[A] ???` is, or as a case class, either inside the object or next to it.
+You can define it as a type alias inside `object Zipper`, where the `TODO` comment is, or as a case class, either inside the object or next to it.
 
 Whatever you choose, two zippers that focus on the same node of the same tree must be equal, however they got there: the tests compare zippers with each other.
 Case classes, tuples and immutable collections are compared by their contents.
