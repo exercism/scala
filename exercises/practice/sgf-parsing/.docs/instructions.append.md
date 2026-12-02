@@ -2,7 +2,7 @@
 
 ## Track specific instructions
 
-The stub extends `RegexParsers` from the `scala-parser-combinators` library, which is already listed in the `build.sbt` of this exercise.
+The stub extends `RegexParsers` from the `scala-parser-combinators` library, which is already listed in the `build.sbt` of this exercise, so you can use it both locally and in the online editor.
 With [parser combinators][parser-combinators] you write a small parser for each part of the format and combine them, so that the code reads much like the grammar of SGF.
 You do not have to use the library: remove `extends RegexParsers` if you prefer to write the parser by hand.
 
