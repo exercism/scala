@@ -23,7 +23,8 @@ object Numbers extends RegexParsers:
     case _                  => None
 ```
 
-- A string or a regular expression is a parser that matches itself, and `RegexParsers` skips the whitespace between them.
+- A string is a parser that matches exactly that text, and a regular expression is a parser that matches whatever the expression matches.
+  `RegexParsers` skips the whitespace before each of them.
 - `^^` converts the result of a parser.
 - `~` runs two parsers in sequence and keeps both results, while `~>` and `<~` keep only the result the arrow points at.
 - `rep` and `repsep` repeat a parser, and `|` tries an alternative.
