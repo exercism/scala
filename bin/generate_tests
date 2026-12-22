@@ -8,7 +8,7 @@ Usage:
     bin/generate_tests                # every exercise that has a template
     bin/generate_tests leap darts     # only these
     bin/generate_tests --check        # exit 1 if any suite is out of date
-    bin/generate_tests --no-pull      # skip refreshing problem-specifications
+    bin/generate_tests --pull         # refresh the problem-specifications
 """
 
 import json
