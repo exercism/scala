@@ -50,12 +50,12 @@ bin/configlet sync --tests      # clones problem-specifications; see the note be
 bin/generate_tests              # regenerate every exercise that has a template
 bin/generate_tests darts        # just one
 bin/generate_tests --check      # what CI runs
-bin/generate_tests --no-pull    # skip refreshing problem-specifications
+bin/generate_tests --pull       # refresh the problem-specifications then regenerate
 ```
 
 `bin/fetch-configlet` only downloads configlet itself.
 The problem-specifications clone that `bin/generate_tests` reads is made by running a configlet command that needs it, such as `configlet sync`.
-Afterwards `bin/generate_tests` keeps that clone current with `git pull` unless `--no-pull` is passed.
+Afterwards `bin/generate_tests` can update that repo if `--pull` is passed.
 
 Generated suites must not be edited by hand - change the template and regenerate.
 
