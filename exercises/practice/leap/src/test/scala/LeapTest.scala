@@ -7,14 +7,14 @@ import org.scalatest.matchers.should.Matchers
   */
 class LeapTest extends AnyFunSuite with Matchers:
 
-  test("year not divisible by 4 in common year"):
+  test("year not divisible by 4 is not a leap year"):
     Leap.leapYear(2015) should be(false)
 
-  test("year divisible by 2, not divisible by 4 in common year"):
+  test("year divisible by 2, not divisible by 4 is not a leap year"):
     pending
     Leap.leapYear(1970) should be(false)
 
-  test("year divisible by 4, not divisible by 100 in leap year"):
+  test("year divisible by 4, not divisible by 100 is a leap year"):
     pending
     Leap.leapYear(1996) should be(true)
 
@@ -22,7 +22,7 @@ class LeapTest extends AnyFunSuite with Matchers:
     pending
     Leap.leapYear(1960) should be(true)
 
-  test("year divisible by 100, not divisible by 400 in common year"):
+  test("year divisible by 100, not divisible by 400 is not a leap year"):
     pending
     Leap.leapYear(2100) should be(false)
 
@@ -30,7 +30,7 @@ class LeapTest extends AnyFunSuite with Matchers:
     pending
     Leap.leapYear(1900) should be(false)
 
-  test("year divisible by 400 is leap year"):
+  test("year divisible by 400 is a leap year"):
     pending
     Leap.leapYear(2000) should be(true)
 
@@ -38,6 +38,6 @@ class LeapTest extends AnyFunSuite with Matchers:
     pending
     Leap.leapYear(2400) should be(true)
 
-  test("year divisible by 200, not divisible by 400 in common year"):
+  test("year divisible by 200, not divisible by 400 is not a leap year"):
     pending
     Leap.leapYear(1800) should be(false)

@@ -33,4 +33,4 @@ jobs:
         run: bin/configlet sync --tests || true
 
       - name: Check the generated suites
-        run: bin/generate_tests --check --no-pull
+        run: bin/generate_tests --check
