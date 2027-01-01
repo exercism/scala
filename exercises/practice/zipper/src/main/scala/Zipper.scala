@@ -1,6 +1,6 @@
 object Zipper:
   // A zipper for a binary tree.
-  // ??? Zipper[A] ???
+  // TODO: define the type Zipper[A], here or next to this object
 
   // Get a zipper focussed on the root node.
   def fromTree[A](bt: BinTree[A]): Zipper[A] = ???
