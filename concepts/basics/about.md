@@ -48,6 +48,7 @@ Dividing two integers gives an integer:
 
 A [method][methods] is defined with `def`, followed by its name, its parameters, its return type and, after `=`, its body.
 It returns the value of the last expression of its body, so no `return` keyword is needed.
+Scala does have a `return` keyword, as Java does, but idiomatic Scala leaves it out.
 
 ```scala
 def add(x: Int, y: Int): Int = x + y
