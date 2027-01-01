@@ -12,13 +12,13 @@ As an illustration, this parser reads nested lists of numbers such as `(1 (2 3) 
 import scala.util.parsing.combinator.RegexParsers
 
 enum Nested:
-  case Leaf(value: Int)
+  case Leaf(value: BigInt)
   case Branch(children: List[Nested])
 
 object NestedParser extends RegexParsers:
   import Nested.*
 
-  private def leaf: Parser[Nested] = """\d+""".r ^^ (digits => Leaf(digits.toInt))
+  private def leaf: Parser[Nested] = """\d+""".r ^^ (digits => Leaf(BigInt(digits)))
 
   private def branch: Parser[Nested] = "(" ~> rep(nested) <~ ")" ^^ (Branch(_))
 
