@@ -18,6 +18,9 @@
     "example": [
       ".meta/Example.scala"
     ],
+    "editor": [
+      "src/main/scala/ForthEvaluator.scala"
+    ],
     "invalidator": [
       "build.sbt"
     ]
